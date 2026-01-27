@@ -48,18 +48,6 @@
 ---
 
 
-## 📌 GitHub Stats
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ASBANESHJOEL&theme=tokyo-night)
-
-
-
-
-
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,github,vscode" />
-</p>
-
 
 ## ✨ Fun Fact  
 
