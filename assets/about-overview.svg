@@ -18,9 +18,9 @@
     <text class="body" x="31" y="158" text-anchor="middle">applications and systems</text>
   </g>
   <g transform="translate(875 8)">
-    <rect class="icon" x="9" y="22" width="44" height="38" rx="9"/>
-    <path class="icon" d="M31 9v13M24 9h14M3 32v16M59 32v16M22 43c5 5 13 5 18 0"/>
-    <circle cx="22" cy="34" r="2" fill="#58A6FF"/><circle cx="40" cy="34" r="2" fill="#58A6FF"/>
+    <circle class="icon" cx="31" cy="38" r="29"/>
+    <path class="icon" d="m42 27-8 19-19 8 8-19 19-8Z"/>
+    <circle cx="31" cy="38" r="3" fill="#58A6FF"/>
     <text class="heading" x="31" y="105" text-anchor="middle">EXPLORATION</text>
     <text class="body" x="31" y="135" text-anchor="middle">Exploring perception, robotics</text>
     <text class="body" x="31" y="158" text-anchor="middle">and autonomous technologies</text>
