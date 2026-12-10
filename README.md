@@ -63,20 +63,13 @@ Currently strengthening my foundations in machine learning, computer vision, sof
 
 ---
 
-## Current Areas of Exploration
+## Engineering Roadmap
 
-- Computer Vision and Visual Perception
-- Deep Learning and Machine Learning
-- Autonomous Systems and Robotics
-- Intelligent Agents and AI Architectures
-- Sensor Fusion and Perception Systems
-- Research and Applied AI
+A visual snapshot of where I am today, the capabilities I'm working towards, and the direction I want to take my career.
 
----
-
-## GitHub Activity
-
-Explore my [repositories](https://github.com/ASBANESHJOEL?tab=repositories) and [contribution activity](https://github.com/ASBANESHJOEL?tab=overview) on GitHub.
+<p align="center">
+  <img src="engineering-roadmap.svg" alt="Engineering roadmap: CS foundations, current AI and computer vision focus, perception engineering, autonomous systems, master's in Germany, and a career as an autonomous systems engineer" width="100%" />
+</p>
 
 ---
 
