@@ -3,9 +3,7 @@
 ### Aspiring AI & Autonomous Systems Engineer
 
 <p>
-  <img src="https://img.shields.io/badge/Computer_Vision-1f6feb?style=flat-square" alt="Computer Vision" />
-  <img src="https://img.shields.io/badge/AI_Engineering-238636?style=flat-square" alt="AI Engineering" />
-  <img src="https://img.shields.io/badge/Autonomous_Systems-8957e5?style=flat-square" alt="Autonomous Systems" />
+  <img src="./assets/specialization-tags.svg" width="520" alt="Computer Vision, AI Engineering, and Autonomous Systems" />
 </p>
 
 I'm a Computer Science and Engineering undergraduate interested in building intelligent systems that can perceive, reason, and interact with the real world. I explore **AI, computer vision, and autonomous technologies** through practical projects and research.
@@ -29,29 +27,9 @@ I'm a Computer Science and Engineering undergraduate interested in building inte
 
 ## Technical Skills
 
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**AI, Machine Learning & Computer Vision**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
-
-**Software Development & Tools**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<p align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Technical stack: Python, JavaScript, SQL, NumPy, Pandas, Scikit-learn, OpenCV, YOLO, React, Next.js, FastAPI, Tailwind CSS, Git, GitHub, and VS Code." />
+</p>
 
 ---
 
