@@ -16,12 +16,11 @@ I'm a Computer Science and Engineering undergraduate interested in building inte
 
 ## About Me
 
-- 🎓 B.E. Computer Science and Engineering undergraduate (2024–2028).
-- 🤖 Interested in AI, autonomous systems, and intelligent machines.
-- 👁️ Exploring computer vision, object detection, and visual perception.
-- 🔬 Working on research-oriented problems in AI and computer vision.
-- 🛠️ Building AI-powered applications and software systems.
-- 🌱 Continuously learning, experimenting, and improving.
+A little about what I explore, research, and build.
+
+<p align="center">
+  <img src="./assets/about-overview.svg" width="100%" alt="Research: investigating AI and visual perception problems. Engineering: building practical AI-powered applications and systems. Exploration: exploring perception, robotics and autonomous technologies." />
+</p>
 
 ---
 
