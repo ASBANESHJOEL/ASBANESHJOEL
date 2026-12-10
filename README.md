@@ -28,7 +28,7 @@ I'm a Computer Science and Engineering undergraduate interested in building inte
 ## Technical Skills
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Technical stack: Python, JavaScript, SQL, NumPy, Pandas, Scikit-learn, OpenCV, YOLO, React, Next.js, FastAPI, Tailwind CSS, Git, GitHub, and VS Code." />
+  <img src="./assets/tech-stack-v2.svg" width="100%" alt="Technical stack: Python, JavaScript, SQL, NumPy, Pandas, Scikit-learn, OpenCV, YOLO, React, Next.js, FastAPI, Tailwind CSS, Git, GitHub, and VS Code." />
 </p>
 
 ---
@@ -57,10 +57,21 @@ A visual snapshot of where I am today, the capabilities I'm working towards, and
 
 ## Connect With Me
 
-<p align="left">
-  <a href="https://linkedin.com/in/asbaneshjoel"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:asbaneshjoel2006@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://asbanesh-joel-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/asbaneshjoel">
+    <img src="./assets/linkedin-icon.svg" width="36" height="36" alt="LinkedIn" /><br />
+    <strong>LinkedIn</strong>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:asbaneshjoel2006@gmail.com">
+    <img src="./assets/email-icon.svg" width="36" height="36" alt="Email" /><br />
+    <strong>Email</strong>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://asbanesh-joel-portfolio.vercel.app/">
+    <img src="./assets/portfolio-icon.svg" width="36" height="36" alt="Portfolio" /><br />
+    <strong>Portfolio</strong>
+  </a>
 </p>
 
 ---
