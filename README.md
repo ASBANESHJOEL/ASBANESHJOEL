@@ -2,13 +2,33 @@
 
 ### Aspiring AI & Autonomous Systems Engineer
 
-**Computer Vision · Intelligent Systems · AI Engineering**
+<p>
+  <img src="https://img.shields.io/badge/Computer_Vision-1f6feb?style=flat-square" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/AI_Engineering-238636?style=flat-square" alt="AI Engineering" />
+  <img src="https://img.shields.io/badge/Autonomous_Systems-8957e5?style=flat-square" alt="Autonomous Systems" />
+</p>
 
-I'm a Computer Science and Engineering undergraduate interested in building intelligent systems that can perceive, reason, and interact with the real world.
+I'm a Computer Science and Engineering undergraduate interested in building intelligent systems that can perceive, reason, and interact with the real world. I explore **AI, computer vision, and autonomous technologies** through practical projects and research.
 
-My interests lie at the intersection of **Artificial Intelligence, Computer Vision, and Autonomous Systems**. I enjoy exploring research, developing practical software, and understanding how intelligent technologies can solve real-world engineering problems.
-
-Currently strengthening my foundations in machine learning, computer vision, software engineering, and autonomous technologies.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>🎓 EDUCATION</strong><br />
+      B.E. Computer Science<br />
+      <sub>2024–2028</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>👁️ CURRENT FOCUS</strong><br />
+      Computer Vision<br />
+      <sub>Perception · Deep Learning</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>🤖 CAREER GOAL</strong><br />
+      Autonomous Systems<br />
+      <sub>Intelligent Machines</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
