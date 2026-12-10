@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="190" viewBox="0 0 1080 190">
+  <style>
+    .icon{fill:none;stroke:#58A6FF;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .heading{font:700 19px Arial,sans-serif;fill:#F0F6FC;letter-spacing:.4px}
+    .body{font:16px Arial,sans-serif;fill:#C9D1D9}
+  </style>
+  <g transform="translate(125 8)">
+    <path class="icon" d="M31 8v18l12 12M23 8h16M43 38l9 9M18 48h40M28 26l-9 9M19 35l-8 8M11 43l9 9M37 58v8M24 66h27"/>
+    <circle class="icon" cx="31" cy="31" r="5"/>
+    <text class="heading" x="31" y="105" text-anchor="middle">RESEARCH</text>
+    <text class="body" x="31" y="135" text-anchor="middle">Investigating AI and</text>
+    <text class="body" x="31" y="158" text-anchor="middle">visual perception problems</text>
+  </g>
+  <g transform="translate(500 8)">
+    <path class="icon" d="m18 22-14 16 14 16M44 22l14 16-14 16M37 15 25 61"/>
+    <text class="heading" x="31" y="105" text-anchor="middle">ENGINEERING</text>
+    <text class="body" x="31" y="135" text-anchor="middle">Building practical AI-powered</text>
+    <text class="body" x="31" y="158" text-anchor="middle">applications and systems</text>
+  </g>
+  <g transform="translate(875 8)">
+    <circle class="icon" cx="31" cy="38" r="29"/>
+    <path class="icon" d="M31 15 37 33 55 38 37 43 31 61 25 43 7 38 25 33 31 15Z"/>
+    <path class="icon" d="m31 27 5 11-5 11-5-11 5-11Z"/>
+    <circle cx="31" cy="38" r="3" fill="#58A6FF"/>
+    <text class="heading" x="31" y="105" text-anchor="middle">EXPLORATION</text>
+    <text class="body" x="31" y="135" text-anchor="middle">Exploring perception, robotics</text>
+    <text class="body" x="31" y="158" text-anchor="middle">and autonomous technologies</text>
+  </g>
+</svg>
