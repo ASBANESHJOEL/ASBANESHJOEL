@@ -58,11 +58,11 @@ A visual snapshot of where I am today, the capabilities I'm working towards, and
 ## Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/asbaneshjoel"><img src="./assets/linkedin-icon.svg" width="32" height="32" alt="LinkedIn" /> <strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:asbaneshjoel2006@gmail.com"><img src="./assets/email-icon.svg" width="32" height="32" alt="Email" /> <strong>Email</strong></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://asbanesh-joel-portfolio.vercel.app/"><img src="./assets/portfolio-icon.svg" width="32" height="32" alt="Portfolio" /> <strong>Portfolio</strong></a>
+  <a href="https://linkedin.com/in/asbaneshjoel"><img src="./assets/linkedin-icon.svg" width="32" height="32" alt="LinkedIn" align="middle" />&nbsp;<strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:asbaneshjoel2006@gmail.com"><img src="./assets/email-icon.svg" width="32" height="32" alt="Email" align="middle" />&nbsp;<strong>Email</strong></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://asbanesh-joel-portfolio.vercel.app/"><img src="./assets/portfolio-icon.svg" width="32" height="32" alt="Portfolio" align="middle" />&nbsp;<strong>Portfolio</strong></a>
 </p>
 
 ---
