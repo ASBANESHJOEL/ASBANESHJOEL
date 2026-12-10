@@ -29,7 +29,6 @@ Currently strengthening my foundations in machine learning, computer vision, sof
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **AI, Machine Learning & Computer Vision**
@@ -77,10 +76,7 @@ Currently strengthening my foundations in machine learning, computer vision, sof
 
 ## GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ASBANESHJOEL&show_icons=true&theme=transparent&hide_border=true" height="160" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASBANESHJOEL&layout=compact&theme=transparent&hide_border=true" height="160" alt="Most used languages" />
-</p>
+Explore my [repositories](https://github.com/ASBANESHJOEL?tab=repositories) and [contribution activity](https://github.com/ASBANESHJOEL?tab=overview) on GitHub.
 
 ---
 
