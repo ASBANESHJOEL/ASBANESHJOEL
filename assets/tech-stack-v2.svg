@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330">
+<style>
+.heading{font:700 16px Arial,sans-serif;fill:#8B949E;letter-spacing:1.1px}
+.chip{fill:none;stroke:#30363D;stroke-width:1.5}
+.icon{fill:none;stroke:#58A6FF;stroke-width:1.8}
+.abbr{font:700 9px Arial,sans-serif;fill:#79C0FF}
+.label{font:16px Arial,sans-serif;fill:#E6EDF3}
+</style>
+<text x="48" y="42" class="heading">PROGRAMMING LANGUAGES</text>
+<g transform="translate(337 56)"><rect width="112" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">Py</text><text x="50" y="32" class="label">Python</text></g>
+<g transform="translate(467 56)"><rect width="146" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">JS</text><text x="50" y="32" class="label">JavaScript</text></g>
+<g transform="translate(631 56)"><rect width="112" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">SQL</text><text x="50" y="32" class="label">SQL</text></g>
+<text x="48" y="145" class="heading">AI, MACHINE LEARNING &amp; COMPUTER VISION</text>
+<g transform="translate(198 159)"><rect width="112" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">Np</text><text x="50" y="32" class="label">NumPy</text></g>
+<g transform="translate(328 159)"><rect width="112" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">Pd</text><text x="50" y="32" class="label">Pandas</text></g>
+<g transform="translate(458 159)"><rect width="164" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">Sk</text><text x="50" y="32" class="label">Scikit-learn</text></g>
+<g transform="translate(640 159)"><rect width="112" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">CV</text><text x="50" y="32" class="label">OpenCV</text></g>
+<g transform="translate(770 159)"><rect width="112" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">Y</text><text x="50" y="32" class="label">YOLO</text></g>
+<text x="48" y="248" class="heading">SOFTWARE DEVELOPMENT &amp; TOOLS</text>
+<g transform="translate(57.5 262)"><rect width="112" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">Re</text><text x="50" y="32" class="label">React</text></g>
+<g transform="translate(187.5 262)"><rect width="119" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">N</text><text x="50" y="32" class="label">Next.js</text></g>
+<g transform="translate(324.5 262)"><rect width="119" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">API</text><text x="50" y="32" class="label">FastAPI</text></g>
+<g transform="translate(461.5 262)"><rect width="164" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">Tw</text><text x="50" y="32" class="label">Tailwind CSS</text></g>
+<g transform="translate(643.5 262)"><rect width="112" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">Git</text><text x="50" y="32" class="label">Git</text></g>
+<g transform="translate(773.5 262)"><rect width="112" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">GH</text><text x="50" y="32" class="label">GitHub</text></g>
+<g transform="translate(903.5 262)"><rect width="119" height="52" rx="10" class="chip"/><circle cx="25" cy="26" r="15" class="icon"/><text x="25" y="30" text-anchor="middle" class="abbr">VS</text><text x="50" y="32" class="label">VS Code</text></g>
+</svg>
