@@ -11,7 +11,7 @@
 I'm a Computer Science and Engineering undergraduate interested in building intelligent systems that can perceive, reason, and interact with the real world. I explore **AI, computer vision, and autonomous technologies** through practical projects and research.
 
 <p align="center">
-  <img src="./assets/identity-overview.svg" width="100%" alt="Education: B.E. Computer Science, 2024–2028. Current focus: Computer Vision, Perception and Deep Learning. Career goal: Autonomous Systems and Intelligent Machines." />
+  <img src="./assets/identity-overview-v2.svg" width="100%" alt="Education: B.E. Computer Science, 2024–2028. Current focus: Computer Vision, Perception and Deep Learning. Career goal: Autonomous Systems and Intelligent Machines." />
 </p>
 
 ---
