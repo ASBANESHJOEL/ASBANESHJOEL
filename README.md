@@ -57,28 +57,13 @@ A visual snapshot of where I am today, the capabilities I'm working towards, and
 
 ## Connect With Me
 
-<table align="center" width="72%">
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://linkedin.com/in/asbaneshjoel">
-        <img src="./assets/linkedin-icon.svg" width="36" height="36" alt="LinkedIn" /><br />
-        <strong>LinkedIn</strong>
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="mailto:asbaneshjoel2006@gmail.com">
-        <img src="./assets/email-icon.svg" width="36" height="36" alt="Email" /><br />
-        <strong>Email</strong>
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://asbanesh-joel-portfolio.vercel.app/">
-        <img src="./assets/portfolio-icon.svg" width="36" height="36" alt="Portfolio" /><br />
-        <strong>Portfolio</strong>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://linkedin.com/in/asbaneshjoel"><img src="./assets/linkedin-icon.svg" width="32" height="32" alt="LinkedIn" /> <strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:asbaneshjoel2006@gmail.com"><img src="./assets/email-icon.svg" width="32" height="32" alt="Email" /> <strong>Email</strong></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://asbanesh-joel-portfolio.vercel.app/"><img src="./assets/portfolio-icon.svg" width="32" height="32" alt="Portfolio" /> <strong>Portfolio</strong></a>
+</p>
 
 ---
 
