@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Asbanesh Joel's engineering roadmap</title>
+  <desc id="desc">A horizontal roadmap from computer science foundations through computer vision, autonomous systems study, and a career as an autonomous systems engineer. The current position is AI and computer vision foundations.</desc>
+  <defs>
+    <style>
+      .bg{fill:#0d1117}.line{stroke:#484f58;stroke-width:3;fill:none}.stem{stroke:#484f58;stroke-width:2}.node{fill:#161b22;stroke:#8b949e;stroke-width:3}.done{fill:#238636;stroke:#3fb950;stroke-width:3}.now{fill:#0d1117;stroke:#58a6ff;stroke-width:5}.future{fill:#161b22;stroke:#6e7681;stroke-width:3;stroke-dasharray:5 4}.heading{font:600 19px Arial,sans-serif;fill:#f0f6fc}.sub{font:14px Arial,sans-serif;fill:#c9d1d9}.muted{font:13px Arial,sans-serif;fill:#8b949e}.pill{fill:#1f6feb;opacity:.2;stroke:#58a6ff;stroke-width:1}.pilltext{font:700 12px Arial,sans-serif;fill:#79c0ff;letter-spacing:1px}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="440" rx="16"/>
+  <text x="48" y="45" class="muted">MY ENGINEERING JOURNEY</text>
+  <path class="line" d="M80 220 H1120"/>
+  <path d="M1110 211 L1122 220 L1110 229" fill="none" stroke="#8b949e" stroke-width="2"/>
+  <!-- 1 -->
+  <circle class="done" cx="105" cy="220" r="13"/>
+  <path class="stem" d="M105 204 V145"/>
+  <text x="105" y="91" text-anchor="middle" class="heading">CS Foundations</text>
+  <text x="105" y="114" text-anchor="middle" class="sub">Programming · DSA</text>
+  <text x="105" y="133" text-anchor="middle" class="muted">Undergraduate</text>
+  <!-- 2 -->
+  <circle class="now" cx="300" cy="220" r="27"/>
+  <path class="stem" d="M300 250 V291"/>
+  <rect class="pill" x="249" y="302" width="102" height="25" rx="12"/>
+  <text class="pilltext" x="300" y="319" text-anchor="middle">YOU ARE HERE</text>
+  <text x="300" y="354" text-anchor="middle" class="heading">AI &amp; Vision</text>
+  <text x="300" y="377" text-anchor="middle" class="sub">ML · OpenCV · Detection</text>
+  <text x="300" y="399" text-anchor="middle" class="muted">Current focus</text>
+  <!-- 3 -->
+  <circle class="future" cx="495" cy="220" r="15"/>
+  <path class="stem" d="M495 202 V145"/>
+  <text x="495" y="91" text-anchor="middle" class="heading">Perception Engineering</text>
+  <text x="495" y="114" text-anchor="middle" class="sub">Deep Learning · PyTorch</text>
+  <text x="495" y="133" text-anchor="middle" class="muted">Next focus</text>
+  <!-- 4 -->
+  <circle class="future" cx="690" cy="220" r="15"/>
+  <path class="stem" d="M690 238 V291"/>
+  <text x="690" y="322" text-anchor="middle" class="heading">Autonomous Systems</text>
+  <text x="690" y="345" text-anchor="middle" class="sub">ROS 2 · SLAM · Sensor Fusion</text>
+  <text x="690" y="367" text-anchor="middle" class="muted">Future specialization</text>
+  <!-- 5 -->
+  <circle class="future" cx="885" cy="220" r="15"/>
+  <path class="stem" d="M885 202 V145"/>
+  <text x="885" y="91" text-anchor="middle" class="heading">Master's in Germany</text>
+  <text x="885" y="114" text-anchor="middle" class="sub">Autonomous Systems / Robotics</text>
+  <text x="885" y="133" text-anchor="middle" class="muted">Target: 2028/29</text>
+  <!-- 6 -->
+  <circle class="future" cx="1080" cy="220" r="19"/>
+  <path class="stem" d="M1080 242 V291"/>
+  <text x="1080" y="322" text-anchor="middle" class="heading">Career Goal</text>
+  <text x="1080" y="345" text-anchor="middle" class="sub">Autonomous Systems</text>
+  <text x="1080" y="367" text-anchor="middle" class="sub">Engineer</text>
+  <text x="600" y="423" text-anchor="middle" class="muted">A direction, not a deadline — learning and building at every stage.</text>
+</svg>
