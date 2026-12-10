@@ -13,17 +13,20 @@ I'm a Computer Science and Engineering undergraduate interested in building inte
 <table>
   <tr>
     <td align="center" width="33%">
-      <strong>🎓 EDUCATION</strong><br />
+      <img src="./assets/education.svg" width="36" height="36" alt="Education icon" /><br />
+      <strong>EDUCATION</strong><br />
       B.E. Computer Science<br />
       <sub>2024–2028</sub>
     </td>
     <td align="center" width="33%">
-      <strong>👁️ CURRENT FOCUS</strong><br />
+      <img src="./assets/computer-vision.svg" width="36" height="36" alt="Computer vision icon" /><br />
+      <strong>CURRENT FOCUS</strong><br />
       Computer Vision<br />
       <sub>Perception · Deep Learning</sub>
     </td>
     <td align="center" width="33%">
-      <strong>🤖 CAREER GOAL</strong><br />
+      <img src="./assets/autonomous-systems.svg" width="36" height="36" alt="Autonomous systems icon" /><br />
+      <strong>CAREER GOAL</strong><br />
       Autonomous Systems<br />
       <sub>Intelligent Machines</sub>
     </td>
